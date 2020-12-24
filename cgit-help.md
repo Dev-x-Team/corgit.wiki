@@ -13,6 +13,7 @@ Usage:
     cgit -d: show description
     cgit i: init .git and push origin
     cgit s: status
+    cgit sl: show the status of git by list view
     cgit e: push an existing repo
     cgit ph: push and commit
     cgit pl: fetch and pull
